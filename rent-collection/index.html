@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Rent Collection</title>
+    <meta name="theme-color" content="#0f5c55" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Rent Collection</h1>
+      <input type="month" id="mon" /><button onclick="openSet()" aria-label="Settings">
+        ⚙
+      </button>
+    </header>
+    <div class="sum">
+      <div><small>Total kiraya+bill</small><b id="s1">₹0</b></div>
+      <div><small>Mila</small><b id="s2" class="paid">₹0</b></div>
+      <div><small>Baaki</small><b id="s3" class="due">₹0</b></div>
+    </div>
+    <div id="list"></div>
+
+    <div class="sheet" id="sh" onclick="if (event.target === this) closeS();">
+      <div class="pane" id="pn"></div>
+    </div>
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
